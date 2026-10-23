@@ -22,7 +22,9 @@ const products = await this.prisma.product.findMany({
             
             where: {
 
-                purchaseOrder: where
+                purchaseOrder: {
+                    is: where
+                }
 
             },
 

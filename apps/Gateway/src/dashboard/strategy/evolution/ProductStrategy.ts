@@ -17,7 +17,9 @@ export class ProductEvolutionStrategy implements EvolutionStrategy {
       select: {
         items: {
           where: {
-            purchaseOrder: where
+            purchaseOrder: {
+              is: where
+            }
           },
           select: {
             purchaseOrder: {

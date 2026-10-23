@@ -44,7 +44,7 @@ async getRiskDistribution(filters: DashboardFilterDto) {
             where:{
 
                 purchaseOrder: {
-      ...where
+      is: where
     },  
 
                 fraudScore:{
@@ -61,7 +61,7 @@ async getRiskDistribution(filters: DashboardFilterDto) {
             where:{
 
                purchaseOrder: {
-      ...where
+      is: where
     },
                 fraudScore:{
                     gt:30,
@@ -77,7 +77,7 @@ async getRiskDistribution(filters: DashboardFilterDto) {
             where:{
 
                 purchaseOrder: {
-      ...where
+      is: where
     },
 
                 fraudScore:{
@@ -94,7 +94,7 @@ async getRiskDistribution(filters: DashboardFilterDto) {
             where:{
 
                purchaseOrder: {
-      ...where
+      is: where
     },
                 fraudScore:{
                     gt:80
